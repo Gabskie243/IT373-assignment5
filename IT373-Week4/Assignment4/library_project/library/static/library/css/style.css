@@ -1,0 +1,47 @@
+/* Professional Corporate Design */
+body {
+    background-color: #f5f7fa;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.navbar {
+    background: #2c3e50 !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    color: #07131c !important; 
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.container {
+    background: white;
+    border-radius: 6px;
+    padding: 25px;
+    margin-top: 25px;
+    border-left: 4px solid #3498db;
+}
+
+.card {
+    border: 1px solid #e1e8ed;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: #3498db;
+    box-shadow: 0 2px 8px rgba(52, 152, 219, 0.1);
+}
+
+.card-header {
+    background: #2b80d5;
+    border-bottom: 1px solid #e1e8ed;
+    font-weight: 600;
+}
+
+h2, h5 {
+    color: #2c3e50;
+    font-weight: 600;
+}
